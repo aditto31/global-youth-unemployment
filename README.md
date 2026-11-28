@@ -1,6 +1,5 @@
 # Global Youth Unemployment (Ages 15–24) — End-to-End Data Analytics Project
 
-**Role:** Senior Data Analyst Portfolio / Production Analytics Project  
 **Dataset:** World Bank World Development Indicators (`SL.UEM.1524.ZS` — ILO Modelled Estimates, 2016–2025)  
 **Stack:** Python (Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook) • PostgreSQL 18 • Power BI Desktop + Interactive HTML Executive Report
 
