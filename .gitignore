@@ -1,0 +1,18 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Environment & Secrets
+.env
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Power BI temp/cache files
+powerbi/**/*.abf
+powerbi/**/.pbi/localSettings.json
+powerbi/**/.pbi/cache.abf

@@ -1,0 +1,236 @@
+country_code,country_name,country_slug,entity_type,is_aggregate,region,region_slug,income_group,income_group_rank,has_full_10yr_panel,years_observed,first_year_observed,last_year_observed
+AFE,Africa Eastern and Southern,africa_eastern_and_southern,aggregate,True,,nan,,,True,10,2016,2025
+AFW,Africa Western and Central,africa_western_and_central,aggregate,True,,nan,,,True,10,2016,2025
+ARB,Arab World,arab_world,aggregate,True,,nan,,,True,10,2016,2025
+CEB,Central Europe and the Baltics,central_europe_and_the_baltics,aggregate,True,,nan,,,True,10,2016,2025
+CSS,Caribbean small states,caribbean_small_states,aggregate,True,,nan,,,True,10,2016,2025
+EAP,East Asia & Pacific (excluding high income),east_asia_pacific_excluding_high_income,aggregate,True,,nan,,,True,10,2016,2025
+EAR,Early-demographic dividend,early_demographic_dividend,aggregate,True,,nan,,,True,10,2016,2025
+EAS,East Asia & Pacific,east_asia_pacific,aggregate,True,,nan,,,True,10,2016,2025
+ECA,Europe & Central Asia (excluding high income),europe_central_asia_excluding_high_income,aggregate,True,,nan,,,True,10,2016,2025
+ECS,Europe & Central Asia,europe_central_asia,aggregate,True,,nan,,,True,10,2016,2025
+EMU,Euro area,euro_area,aggregate,True,,nan,,,True,10,2016,2025
+EUU,European Union,european_union,aggregate,True,,nan,,,True,10,2016,2025
+FCV,"Fragility, Conflict, and Violence (FCV) situations",fragility_conflict_and_violence_fcv_situations,aggregate,True,,nan,,,True,10,2016,2025
+HIC,High income,high_income,aggregate,True,,nan,,,True,10,2016,2025
+HPC,Heavily indebted poor countries (HIPC),heavily_indebted_poor_countries_hipc,aggregate,True,,nan,,,True,10,2016,2025
+IBD,IBRD only,ibrd_only,aggregate,True,,nan,,,True,10,2016,2025
+IBT,IDA & IBRD total,ida_ibrd_total,aggregate,True,,nan,,,True,10,2016,2025
+IDA,IDA total,ida_total,aggregate,True,,nan,,,True,10,2016,2025
+IDB,IDA blend,ida_blend,aggregate,True,,nan,,,True,10,2016,2025
+IDX,IDA only,ida_only,aggregate,True,,nan,,,True,10,2016,2025
+LAC,Latin America & Caribbean (excluding high income),latin_america_caribbean_excluding_high_income,aggregate,True,,nan,,,True,10,2016,2025
+LCN,Latin America & Caribbean,latin_america_caribbean,aggregate,True,,nan,,,True,10,2016,2025
+LDC,Least developed countries: UN classification,least_developed_countries_un_classification,aggregate,True,,nan,,,True,10,2016,2025
+LIC,Low income,low_income,aggregate,True,,nan,,,True,10,2016,2025
+LMC,Lower middle income,lower_middle_income,aggregate,True,,nan,,,True,10,2016,2025
+LMY,Low & middle income,low_middle_income,aggregate,True,,nan,,,True,10,2016,2025
+LTE,Late-demographic dividend,late_demographic_dividend,aggregate,True,,nan,,,True,10,2016,2025
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",middle_east_north_africa_afghanistan_pakistan,aggregate,True,,nan,,,True,10,2016,2025
+MIC,Middle income,middle_income,aggregate,True,,nan,,,True,10,2016,2025
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",middle_east_north_africa_afghanistan_pakistan_excluding_high_income,aggregate,True,,nan,,,True,10,2016,2025
+NAC,North America,north_america,aggregate,True,,nan,,,True,10,2016,2025
+OED,OECD members,oecd_members,aggregate,True,,nan,,,True,10,2016,2025
+OSS,Other small states,other_small_states,aggregate,True,,nan,,,True,10,2016,2025
+PRE,Pre-demographic dividend,pre_demographic_dividend,aggregate,True,,nan,,,True,10,2016,2025
+PSS,Pacific island small states,pacific_island_small_states,aggregate,True,,nan,,,True,10,2016,2025
+PST,Post-demographic dividend,post_demographic_dividend,aggregate,True,,nan,,,True,10,2016,2025
+SAS,South Asia,south_asia,aggregate,True,,nan,,,True,10,2016,2025
+SSA,Sub-Saharan Africa (excluding high income),sub_saharan_africa_excluding_high_income,aggregate,True,,nan,,,True,10,2016,2025
+SSF,Sub-Saharan Africa,sub_saharan_africa,aggregate,True,,nan,,,True,10,2016,2025
+SST,Small states,small_states,aggregate,True,,nan,,,True,10,2016,2025
+TEA,East Asia & Pacific (IDA & IBRD countries),east_asia_pacific_ida_ibrd_countries,aggregate,True,,nan,,,True,10,2016,2025
+TEC,Europe & Central Asia (IDA & IBRD countries),europe_central_asia_ida_ibrd_countries,aggregate,True,,nan,,,True,10,2016,2025
+TLA,Latin America & the Caribbean (IDA & IBRD countries),latin_america_the_caribbean_ida_ibrd_countries,aggregate,True,,nan,,,True,10,2016,2025
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",middle_east_north_africa_afghanistan_pakistan_ida_ibrd,aggregate,True,,nan,,,True,10,2016,2025
+TSA,South Asia (IDA & IBRD),south_asia_ida_ibrd,aggregate,True,,nan,,,True,10,2016,2025
+TSS,Sub-Saharan Africa (IDA & IBRD countries),sub_saharan_africa_ida_ibrd_countries,aggregate,True,,nan,,,True,10,2016,2025
+UMC,Upper middle income,upper_middle_income,aggregate,True,,nan,,,True,10,2016,2025
+WLD,World,world,aggregate,True,,nan,,,True,10,2016,2025
+AFG,Afghanistan,afghanistan,country,False,Middle East & North Africa,middle_east_north_africa,Low income,1.0,True,10,2016,2025
+AGO,Angola,angola,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+ALB,Albania,albania,country,False,Europe & Central Asia,europe_central_asia,Upper middle income,3.0,True,10,2016,2025
+ARE,United Arab Emirates,united_arab_emirates,country,False,Middle East & North Africa,middle_east_north_africa,High income,4.0,True,10,2016,2025
+ARG,Argentina,argentina,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+ARM,Armenia,armenia,country,False,Europe & Central Asia,europe_central_asia,Upper middle income,3.0,True,10,2016,2025
+AUS,Australia,australia,country,False,East Asia & Pacific,east_asia_pacific,High income,4.0,True,10,2016,2025
+AUT,Austria,austria,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+AZE,Azerbaijan,azerbaijan,country,False,Europe & Central Asia,europe_central_asia,Upper middle income,3.0,True,10,2016,2025
+BDI,Burundi,burundi,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+BEL,Belgium,belgium,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+BEN,Benin,benin,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+BFA,Burkina Faso,burkina_faso,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+BGD,Bangladesh,bangladesh,country,False,South Asia,south_asia,Lower middle income,2.0,True,10,2016,2025
+BGR,Bulgaria,bulgaria,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+BHR,Bahrain,bahrain,country,False,Middle East & North Africa,middle_east_north_africa,High income,4.0,True,10,2016,2025
+BHS,"Bahamas, The",bahamas_the,country,False,Latin America & Caribbean,latin_america_caribbean,High income,4.0,True,10,2016,2025
+BIH,Bosnia and Herzegovina,bosnia_and_herzegovina,country,False,Europe & Central Asia,europe_central_asia,Upper middle income,3.0,True,10,2016,2025
+BLR,Belarus,belarus,country,False,Europe & Central Asia,europe_central_asia,Upper middle income,3.0,True,10,2016,2025
+BLZ,Belize,belize,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+BOL,Bolivia,bolivia,country,False,Latin America & Caribbean,latin_america_caribbean,Lower middle income,2.0,True,10,2016,2025
+BRA,Brazil,brazil,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+BRB,Barbados,barbados,country,False,Latin America & Caribbean,latin_america_caribbean,High income,4.0,True,10,2016,2025
+BRN,Brunei Darussalam,brunei_darussalam,country,False,East Asia & Pacific,east_asia_pacific,High income,4.0,True,10,2016,2025
+BTN,Bhutan,bhutan,country,False,South Asia,south_asia,Lower middle income,2.0,True,10,2016,2025
+BWA,Botswana,botswana,country,False,Sub-Saharan Africa,sub_saharan_africa,Upper middle income,3.0,True,10,2016,2025
+CAF,Central African Republic,central_african_republic,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+CAN,Canada,canada,country,False,North America,north_america,High income,4.0,True,10,2016,2025
+CHE,Switzerland,switzerland,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+CHI,Channel Islands,channel_islands,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+CHL,Chile,chile,country,False,Latin America & Caribbean,latin_america_caribbean,High income,4.0,True,10,2016,2025
+CHN,China,china,country,False,East Asia & Pacific,east_asia_pacific,Upper middle income,3.0,True,10,2016,2025
+CIV,Cote d'Ivoire,cote_d_ivoire,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+CMR,Cameroon,cameroon,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+COD,"Congo, Dem. Rep.",congo_dem_rep,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+COG,"Congo, Rep.",congo_rep,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+COL,Colombia,colombia,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+COM,Comoros,comoros,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+CPV,Cabo Verde,cabo_verde,country,False,Sub-Saharan Africa,sub_saharan_africa,Upper middle income,3.0,True,10,2016,2025
+CRI,Costa Rica,costa_rica,country,False,Latin America & Caribbean,latin_america_caribbean,High income,4.0,True,10,2016,2025
+CUB,Cuba,cuba,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+CYP,Cyprus,cyprus,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+CZE,Czechia,czechia,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+DEU,Germany,germany,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+DJI,Djibouti,djibouti,country,False,Middle East & North Africa,middle_east_north_africa,Lower middle income,2.0,True,10,2016,2025
+DNK,Denmark,denmark,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+DOM,Dominican Republic,dominican_republic,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+DZA,Algeria,algeria,country,False,Middle East & North Africa,middle_east_north_africa,Upper middle income,3.0,True,10,2016,2025
+ECU,Ecuador,ecuador,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+EGY,"Egypt, Arab Rep.",egypt_arab_rep,country,False,Middle East & North Africa,middle_east_north_africa,Lower middle income,2.0,True,10,2016,2025
+ERI,Eritrea,eritrea,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+ESP,Spain,spain,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+EST,Estonia,estonia,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+ETH,Ethiopia,ethiopia,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+FIN,Finland,finland,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+FJI,Fiji,fiji,country,False,East Asia & Pacific,east_asia_pacific,Upper middle income,3.0,True,10,2016,2025
+FRA,France,france,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+GAB,Gabon,gabon,country,False,Sub-Saharan Africa,sub_saharan_africa,Upper middle income,3.0,True,10,2016,2025
+GBR,United Kingdom,united_kingdom,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+GEO,Georgia,georgia,country,False,Europe & Central Asia,europe_central_asia,Upper middle income,3.0,True,10,2016,2025
+GHA,Ghana,ghana,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+GIN,Guinea,guinea,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+GMB,"Gambia, The",gambia_the,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+GNB,Guinea-Bissau,guinea_bissau,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+GNQ,Equatorial Guinea,equatorial_guinea,country,False,Sub-Saharan Africa,sub_saharan_africa,Upper middle income,3.0,True,10,2016,2025
+GRC,Greece,greece,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+GTM,Guatemala,guatemala,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+GUM,Guam,guam,country,False,East Asia & Pacific,east_asia_pacific,High income,4.0,True,10,2016,2025
+GUY,Guyana,guyana,country,False,Latin America & Caribbean,latin_america_caribbean,High income,4.0,True,10,2016,2025
+HKG,"Hong Kong SAR, China",hong_kong_sar_china,country,False,East Asia & Pacific,east_asia_pacific,High income,4.0,True,10,2016,2025
+HND,Honduras,honduras,country,False,Latin America & Caribbean,latin_america_caribbean,Lower middle income,2.0,True,10,2016,2025
+HRV,Croatia,croatia,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+HTI,Haiti,haiti,country,False,Latin America & Caribbean,latin_america_caribbean,Lower middle income,2.0,True,10,2016,2025
+HUN,Hungary,hungary,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+IDN,Indonesia,indonesia,country,False,East Asia & Pacific,east_asia_pacific,Upper middle income,3.0,True,10,2016,2025
+IND,India,india,country,False,South Asia,south_asia,Lower middle income,2.0,True,10,2016,2025
+IRL,Ireland,ireland,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+IRN,"Iran, Islamic Rep.",iran_islamic_rep,country,False,Middle East & North Africa,middle_east_north_africa,Upper middle income,3.0,True,10,2016,2025
+IRQ,Iraq,iraq,country,False,Middle East & North Africa,middle_east_north_africa,Upper middle income,3.0,True,10,2016,2025
+ISL,Iceland,iceland,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+ISR,Israel,israel,country,False,Middle East & North Africa,middle_east_north_africa,High income,4.0,True,10,2016,2025
+ITA,Italy,italy,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+JAM,Jamaica,jamaica,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+JOR,Jordan,jordan,country,False,Middle East & North Africa,middle_east_north_africa,Upper middle income,3.0,True,10,2016,2025
+JPN,Japan,japan,country,False,East Asia & Pacific,east_asia_pacific,High income,4.0,True,10,2016,2025
+KAZ,Kazakhstan,kazakhstan,country,False,Europe & Central Asia,europe_central_asia,Upper middle income,3.0,True,10,2016,2025
+KEN,Kenya,kenya,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+KGZ,Kyrgyz Republic,kyrgyz_republic,country,False,Europe & Central Asia,europe_central_asia,Lower middle income,2.0,True,10,2016,2025
+KHM,Cambodia,cambodia,country,False,East Asia & Pacific,east_asia_pacific,Lower middle income,2.0,True,10,2016,2025
+KOR,"Korea, Rep.",korea_rep,country,False,East Asia & Pacific,east_asia_pacific,High income,4.0,True,10,2016,2025
+KWT,Kuwait,kuwait,country,False,Middle East & North Africa,middle_east_north_africa,High income,4.0,True,10,2016,2025
+LAO,Lao PDR,lao_pdr,country,False,East Asia & Pacific,east_asia_pacific,Lower middle income,2.0,True,10,2016,2025
+LBN,Lebanon,lebanon,country,False,Middle East & North Africa,middle_east_north_africa,Lower middle income,2.0,False,8,2016,2023
+LBR,Liberia,liberia,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+LBY,Libya,libya,country,False,Middle East & North Africa,middle_east_north_africa,Upper middle income,3.0,True,10,2016,2025
+LCA,St. Lucia,st_lucia,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+LKA,Sri Lanka,sri_lanka,country,False,South Asia,south_asia,Upper middle income,3.0,True,10,2016,2025
+LSO,Lesotho,lesotho,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+LTU,Lithuania,lithuania,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+LUX,Luxembourg,luxembourg,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+LVA,Latvia,latvia,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+MAC,"Macao SAR, China",macao_sar_china,country,False,East Asia & Pacific,east_asia_pacific,High income,4.0,True,10,2016,2025
+MAR,Morocco,morocco,country,False,Middle East & North Africa,middle_east_north_africa,Lower middle income,2.0,True,10,2016,2025
+MDA,Moldova,moldova,country,False,Europe & Central Asia,europe_central_asia,Upper middle income,3.0,True,10,2016,2025
+MDG,Madagascar,madagascar,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+MDV,Maldives,maldives,country,False,South Asia,south_asia,Upper middle income,3.0,True,10,2016,2025
+MEX,Mexico,mexico,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+MKD,North Macedonia,north_macedonia,country,False,Europe & Central Asia,europe_central_asia,Upper middle income,3.0,True,10,2016,2025
+MLI,Mali,mali,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+MLT,Malta,malta,country,False,Middle East & North Africa,middle_east_north_africa,High income,4.0,True,10,2016,2025
+MMR,Myanmar,myanmar,country,False,East Asia & Pacific,east_asia_pacific,Lower middle income,2.0,True,10,2016,2025
+MNE,Montenegro,montenegro,country,False,Europe & Central Asia,europe_central_asia,Upper middle income,3.0,True,10,2016,2025
+MNG,Mongolia,mongolia,country,False,East Asia & Pacific,east_asia_pacific,Upper middle income,3.0,True,10,2016,2025
+MOZ,Mozambique,mozambique,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+MRT,Mauritania,mauritania,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+MUS,Mauritius,mauritius,country,False,Sub-Saharan Africa,sub_saharan_africa,Upper middle income,3.0,True,10,2016,2025
+MWI,Malawi,malawi,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+MYS,Malaysia,malaysia,country,False,East Asia & Pacific,east_asia_pacific,Upper middle income,3.0,True,10,2016,2025
+NAM,Namibia,namibia,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+NCL,New Caledonia,new_caledonia,country,False,East Asia & Pacific,east_asia_pacific,High income,4.0,True,10,2016,2025
+NER,Niger,niger,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+NGA,Nigeria,nigeria,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+NIC,Nicaragua,nicaragua,country,False,Latin America & Caribbean,latin_america_caribbean,Lower middle income,2.0,True,10,2016,2025
+NLD,Netherlands,netherlands,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+NOR,Norway,norway,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+NPL,Nepal,nepal,country,False,South Asia,south_asia,Lower middle income,2.0,True,10,2016,2025
+NZL,New Zealand,new_zealand,country,False,East Asia & Pacific,east_asia_pacific,High income,4.0,True,10,2016,2025
+OMN,Oman,oman,country,False,Middle East & North Africa,middle_east_north_africa,High income,4.0,True,10,2016,2025
+PAK,Pakistan,pakistan,country,False,Middle East & North Africa,middle_east_north_africa,Lower middle income,2.0,True,10,2016,2025
+PAN,Panama,panama,country,False,Latin America & Caribbean,latin_america_caribbean,High income,4.0,True,10,2016,2025
+PER,Peru,peru,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+PHL,Philippines,philippines,country,False,East Asia & Pacific,east_asia_pacific,Upper middle income,3.0,True,10,2016,2025
+PNG,Papua New Guinea,papua_new_guinea,country,False,East Asia & Pacific,east_asia_pacific,Lower middle income,2.0,True,10,2016,2025
+POL,Poland,poland,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+PRI,Puerto Rico (US),puerto_rico_us,country,False,Latin America & Caribbean,latin_america_caribbean,High income,4.0,True,10,2016,2025
+PRK,"Korea, Dem. People's Rep.",korea_dem_people_s_rep,country,False,East Asia & Pacific,east_asia_pacific,Low income,1.0,True,10,2016,2025
+PRT,Portugal,portugal,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+PRY,Paraguay,paraguay,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+PSE,West Bank and Gaza,west_bank_and_gaza,country,False,Middle East & North Africa,middle_east_north_africa,Lower middle income,2.0,False,7,2016,2022
+PYF,French Polynesia,french_polynesia,country,False,East Asia & Pacific,east_asia_pacific,High income,4.0,True,10,2016,2025
+QAT,Qatar,qatar,country,False,Middle East & North Africa,middle_east_north_africa,High income,4.0,True,10,2016,2025
+ROU,Romania,romania,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+RUS,Russian Federation,russian_federation,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+RWA,Rwanda,rwanda,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+SAU,Saudi Arabia,saudi_arabia,country,False,Middle East & North Africa,middle_east_north_africa,High income,4.0,True,10,2016,2025
+SDN,Sudan,sudan,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,False,7,2016,2022
+SEN,Senegal,senegal,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+SGP,Singapore,singapore,country,False,East Asia & Pacific,east_asia_pacific,High income,4.0,True,10,2016,2025
+SLB,Solomon Islands,solomon_islands,country,False,East Asia & Pacific,east_asia_pacific,Lower middle income,2.0,True,10,2016,2025
+SLE,Sierra Leone,sierra_leone,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+SLV,El Salvador,el_salvador,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+SOM,"Somalia, Fed. Rep.",somalia_fed_rep,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+SRB,Serbia,serbia,country,False,Europe & Central Asia,europe_central_asia,Upper middle income,3.0,True,10,2016,2025
+SSD,South Sudan,south_sudan,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,False,8,2016,2023
+STP,Sao Tome and Principe,sao_tome_and_principe,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+SUR,Suriname,suriname,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+SVK,Slovak Republic,slovak_republic,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+SVN,Slovenia,slovenia,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+SWE,Sweden,sweden,country,False,Europe & Central Asia,europe_central_asia,High income,4.0,True,10,2016,2025
+SWZ,Eswatini,eswatini,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+SYR,Syrian Arab Republic,syrian_arab_republic,country,False,Middle East & North Africa,middle_east_north_africa,Low income,1.0,True,10,2016,2025
+TCD,Chad,chad,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+TGO,Togo,togo,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+THA,Thailand,thailand,country,False,East Asia & Pacific,east_asia_pacific,Upper middle income,3.0,True,10,2016,2025
+TJK,Tajikistan,tajikistan,country,False,Europe & Central Asia,europe_central_asia,Lower middle income,2.0,True,10,2016,2025
+TKM,Turkmenistan,turkmenistan,country,False,Europe & Central Asia,europe_central_asia,Upper middle income,3.0,True,10,2016,2025
+TLS,Timor-Leste,timor_leste,country,False,East Asia & Pacific,east_asia_pacific,Lower middle income,2.0,True,10,2016,2025
+TON,Tonga,tonga,country,False,East Asia & Pacific,east_asia_pacific,Upper middle income,3.0,True,10,2016,2025
+TTO,Trinidad and Tobago,trinidad_and_tobago,country,False,Latin America & Caribbean,latin_america_caribbean,High income,4.0,True,10,2016,2025
+TUN,Tunisia,tunisia,country,False,Middle East & North Africa,middle_east_north_africa,Lower middle income,2.0,True,10,2016,2025
+TUR,Turkiye,turkiye,country,False,Europe & Central Asia,europe_central_asia,Upper middle income,3.0,True,10,2016,2025
+TZA,Tanzania,tanzania,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+UGA,Uganda,uganda,country,False,Sub-Saharan Africa,sub_saharan_africa,Low income,1.0,True,10,2016,2025
+UKR,Ukraine,ukraine,country,False,Europe & Central Asia,europe_central_asia,Upper middle income,3.0,False,6,2016,2021
+URY,Uruguay,uruguay,country,False,Latin America & Caribbean,latin_america_caribbean,High income,4.0,True,10,2016,2025
+USA,United States,united_states,country,False,North America,north_america,High income,4.0,True,10,2016,2025
+UZB,Uzbekistan,uzbekistan,country,False,Europe & Central Asia,europe_central_asia,Lower middle income,2.0,True,10,2016,2025
+VCT,St. Vincent and the Grenadines,st_vincent_and_the_grenadines,country,False,Latin America & Caribbean,latin_america_caribbean,Upper middle income,3.0,True,10,2016,2025
+VEN,"Venezuela, RB",venezuela_rb,country,False,Latin America & Caribbean,latin_america_caribbean,Lower middle income,2.0,True,10,2016,2025
+VIR,Virgin Islands (U.S.),virgin_islands_u_s,country,False,Latin America & Caribbean,latin_america_caribbean,High income,4.0,True,10,2016,2025
+VNM,Viet Nam,viet_nam,country,False,East Asia & Pacific,east_asia_pacific,Upper middle income,3.0,True,10,2016,2025
+VUT,Vanuatu,vanuatu,country,False,East Asia & Pacific,east_asia_pacific,Lower middle income,2.0,True,10,2016,2025
+WSM,Samoa,samoa,country,False,East Asia & Pacific,east_asia_pacific,Upper middle income,3.0,True,10,2016,2025
+YEM,"Yemen, Rep.",yemen_rep,country,False,Middle East & North Africa,middle_east_north_africa,Low income,1.0,True,10,2016,2025
+ZAF,South Africa,south_africa,country,False,Sub-Saharan Africa,sub_saharan_africa,Upper middle income,3.0,True,10,2016,2025
+ZMB,Zambia,zambia,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025
+ZWE,Zimbabwe,zimbabwe,country,False,Sub-Saharan Africa,sub_saharan_africa,Lower middle income,2.0,True,10,2016,2025

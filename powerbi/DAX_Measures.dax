@@ -1,0 +1,82 @@
+/* ============================================================================
+   DAX_Measures.dax
+   Beginner-Friendly DAX Measures for Power BI Desktop
+   Tables: dim_entity, fact_youth_unemployment
+   ============================================================================ */
+
+/* --- 1. Basic KPIs (Filter to real countries only) --- */
+
+Avg Youth Unemployment % =
+CALCULATE(
+    AVERAGE(fact_youth_unemployment[youth_unemployment_pct]),
+    dim_entity[entity_type] = "country"
+)
+
+Latest Year =
+MAX(fact_youth_unemployment[year])
+
+Latest Youth Unemployment % =
+CALCULATE(
+    [Avg Youth Unemployment %],
+    fact_youth_unemployment[year] = MAX(fact_youth_unemployment[year])
+)
+
+Total Reporting Countries =
+CALCULATE(
+    DISTINCTCOUNT(fact_youth_unemployment[country_code]),
+    dim_entity[entity_type] = "country"
+)
+
+Critical Countries (>=35%) =
+CALCULATE(
+    DISTINCTCOUNT(fact_youth_unemployment[country_code]),
+    dim_entity[entity_type] = "country",
+    fact_youth_unemployment[severity_tier] = "critical_35_plus"
+)
+
+/* --- 2. World Benchmark ('WLD') --- */
+
+World Benchmark % =
+CALCULATE(
+    AVERAGE(fact_youth_unemployment[youth_unemployment_pct]),
+    ALL(dim_entity),
+    dim_entity[country_code] = "WLD"
+)
+
+Gap vs World (pp) =
+[Avg Youth Unemployment %] - [World Benchmark %]
+
+/* --- 3. Year-over-Year & COVID Comparison --- */
+
+Prior Year Rate % =
+CALCULATE(
+    [Avg Youth Unemployment %],
+    fact_youth_unemployment[year] = MAX(fact_youth_unemployment[year]) - 1
+)
+
+YoY Change (pp) =
+[Avg Youth Unemployment %] - [Prior Year Rate %]
+
+Rate 2019 (Pre-COVID) % =
+CALCULATE(
+    [Avg Youth Unemployment %],
+    fact_youth_unemployment[year] = 2019
+)
+
+Rate 2020 (COVID Shock) % =
+CALCULATE(
+    [Avg Youth Unemployment %],
+    fact_youth_unemployment[year] = 2020
+)
+
+Change vs 2019 (pp) =
+[Latest Youth Unemployment %] - [Rate 2019 (Pre-COVID) %]
+
+/* --- 4. Simple Color Helper for Conditional Formatting --- */
+
+Change Color =
+IF(
+    [Change vs 2019 (pp)] <= 0,
+    "#059669",
+    "#DC2626"
+)
